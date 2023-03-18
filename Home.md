@@ -1,4 +1,4 @@
-# this project include following sensors:
+# This raspberry PICO project include following sensors:
 * GPS
 * Grove Multi Gas sensor version 2 NO2 + CO + VOC + C2H5OH
 * Grove ozone sensor  O3
