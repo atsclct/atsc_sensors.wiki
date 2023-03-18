@@ -6,6 +6,7 @@
 * UART 5V - SDS001 PM25 + PM10 sensor
 * I2C 5V - BME280 temperature + relative humidity + pressure
 
+
 It automatically saves the measurements in SD card (SPI - 3.3V). Also shows the real time observations on a small OLED (I2C 3.3V - SSD1306). 
 Note: the calibration for multi gas sensor against temperature and relative humidity is not included yet. The measurements of Multi Gas sensor needs further calibration. I bought two ozone sensors and they do not give the same readings side-by-side. SCD41 gives a very variable observations in a relatively stable lab condition. Therefore, caution is needed to interpret the values of these sensors. PM25 and PM10 readings seem reasonable. Because BME280 sensor is inside the box, its reading does not tell the ambient air condition. Nevertheless, this project provide some interesting measurements. 
 
